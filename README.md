@@ -1,7 +1,6 @@
 # MageBuffs
 
-A small window for WoW Forever that shows who in your group is missing your Mage buffs, and buffs them with a
-click. It does nothing on other classes.
+A small window for WoW Forever that shows who in your group is missing Arcane Intellect, Dampen/Amplify Magic, and keeps track of your own Mage/Ice Armor.
 
 MageBuffs is a fork of [Magely Forever](https://github.com/Spotnick2/Magely) v1.3.0 by Spotnick, used under the
 MIT license.
